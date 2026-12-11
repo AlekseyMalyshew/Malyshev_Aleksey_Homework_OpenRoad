@@ -1,0 +1,7 @@
+design,platform,series,variant,period_ns,setup_ns,hold_ns,power_w,area_um2,fmax_mhz,route_drc,gds_bytes,report
+alu,sky130hd,tech,tech_22.3ns,22.3,-0.27,4.48,0.000314,10917.9717,44.30660168365086,0,2431038,logs/sky130hd/alu/tech_22.3ns/6_report.log
+alu,nangate45,tech,tech_5.8ns,5.8,0.29,1.16,0.000208,2106.9861,181.48820326678768,0,1324052,logs/nangate45/alu/tech_5.8ns/6_report.log
+alu,asap7,tech,tech_2.83ns,2.83,0.22697,0.54099,0.00011,155.6561,384.1676815096253,0,3360448,logs/asap7/alu/tech_2.83ns/6_report.log
+sat_mac,sky130hd,tech,tech_7.53ns,7.53,0.24,0.49,0.00155,8652.0479,137.17421124828533,0,1390612,logs/sky130hd/sat_mac/tech_7.53ns/6_report.log
+sat_mac,nangate45,tech,tech_1.76ns,1.76,0.08,0.12,0.000524,1672.608,595.2380952380953,0,823772,logs/nangate45/sat_mac/tech_1.76ns/6_report.log
+sat_mac,asap7,tech,tech_0.81ns,0.81,0.07194,0.05843,0.000689,121.189,1354.9033953879089,0,2246186,logs/asap7/sat_mac/tech_0.81ns/6_report.log

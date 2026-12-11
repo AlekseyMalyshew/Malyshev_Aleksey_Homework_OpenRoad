@@ -1,0 +1,11 @@
+design,platform,series,variant,period_ns,setup_ns,hold_ns,power_w,area_um2,fmax_mhz,route_drc,gds_bytes,report
+alu,nangate45,sweep,sweep_7ns,7.0,1.59,1.4,0.000165,2034.1021,184.84288354898337,0,1259202,logs/nangate45/alu/sweep_7ns/6_report.log
+alu,nangate45,sweep,sweep_6ns,6.0,0.77,1.2,0.000184,2037.028,191.20458891013382,0,1246076,logs/nangate45/alu/sweep_6ns/6_report.log
+alu,nangate45,sweep,sweep_5ns,5.0,0.04,1.0,0.000209,2032.506,201.61290322580646,0,1197580,logs/nangate45/alu/sweep_5ns/6_report.log
+alu,nangate45,sweep,sweep_4ns,4.0,-0.37,0.8,0.000272,2201.948,228.83295194508008,0,1262100,logs/nangate45/alu/sweep_4ns/6_report.log
+alu,nangate45,sweep,sweep_3ns,3.0,-1.16,0.6,0.000353,2263.926,240.3846153846154,0,1265400,logs/nangate45/alu/sweep_3ns/6_report.log
+sat_mac,nangate45,sweep,sweep_2.19ns,2.19,0.42,0.12,0.000428,1672.874,564.9717514124294,0,820016,logs/nangate45/sat_mac/sweep_2.19ns/6_report.log
+sat_mac,nangate45,sweep,sweep_1.95ns,1.95,0.23,0.12,0.000476,1672.874,581.3953488372093,0,816282,logs/nangate45/sat_mac/sweep_1.95ns/6_report.log
+sat_mac,nangate45,sweep,sweep_1.75ns,1.75,0.07,0.12,0.000528,1672.874,595.2380952380953,0,821896,logs/nangate45/sat_mac/sweep_1.75ns/6_report.log
+sat_mac,nangate45,sweep,sweep_1.56ns,1.56,0.0,0.12,0.000594,1689.366,641.025641025641,0,837188,logs/nangate45/sat_mac/sweep_1.56ns/6_report.log
+sat_mac,nangate45,sweep,sweep_1.36ns,1.36,-0.14,0.12,0.000708,1760.6541,666.6666666666666,0,885810,logs/nangate45/sat_mac/sweep_1.36ns/6_report.log

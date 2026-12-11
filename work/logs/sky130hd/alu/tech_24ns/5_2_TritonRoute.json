@@ -1,0 +1,21 @@
+{
+	"detailedroute__route__net": 1459,
+	"detailedroute__route__net__special": 2,
+	"detailedroute__route__drc_errors__iter:1": 1002,
+	"detailedroute__route__wirelength__iter:1": 31902,
+	"detailedroute__route__drc_errors__iter:2": 368,
+	"detailedroute__route__wirelength__iter:2": 31585,
+	"detailedroute__route__drc_errors__iter:3": 350,
+	"detailedroute__route__wirelength__iter:3": 31420,
+	"detailedroute__route__drc_errors__iter:4": 168,
+	"detailedroute__route__wirelength__iter:4": 31378,
+	"detailedroute__route__drc_errors__iter:5": 64,
+	"detailedroute__route__wirelength__iter:5": 31352,
+	"detailedroute__route__drc_errors__iter:6": 0,
+	"detailedroute__route__wirelength__iter:6": 31348,
+	"detailedroute__route__drc_errors": 0,
+	"detailedroute__route__wirelength": 31348,
+	"detailedroute__route__vias": 8428,
+	"detailedroute__route__vias__singlecut": 8428,
+	"detailedroute__route__vias__multicut": 0
+}

@@ -1,0 +1,6 @@
+Tutorial e9e6d73ed603b751ce1897ceb32053d90da2f96d
+ORFS 97d54ba50c9e1213757524d9bd4e1a40d26c1a17
+OPENROAD: /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/OpenROAD
+v2.0-4994-g0d653c681 
+Yosys 0.13+15 (git sha1 bc027b2ca, gcc  -fPIC -Os)
+KLayout 0.27.11
